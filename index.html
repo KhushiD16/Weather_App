@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="search-box">
+                <input type="text" class="input-box" placeholder="Enter your location">
+                <button id="searchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            <div class="location-not-found">
+                <h1 id="city">Sorry, Location not found!</h1>
+                <img src="https://img.freepik.com/free-vector/404-error-design-with-angry-cloud_23-2147733485.jpg" alt="Location Not Found" class="not-found-image">
+            </div>
+        </div>
+        
+        <div class="weather-body">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL6YZXrV1zHbolZx8Z2uVFo-oINkZIQXIJlw&s" alt="Weather Image" class="weather-image">
+            <div class="weather-box">
+                <h2 class="temperature">0<sup>°C</sup></h2>
+                <p class="description">Cloudy</p>
+            </div>
+            <div class="weather-details">
+                <div class="humidity">
+                    <img src="https://cdn-icons-png.flaticon.com/128/8923/8923689.png" alt="Humidity-icon" class="Humidity-icon">
+                    <div class="text">
+                        <span id="humidity">0%</span>
+                        <p class="humidity-title">Humidity</p>
+                    </div>
+                </div>
+                <div class="wind">
+                    <img src="https://cdn-icons-png.flaticon.com/128/5532/5532989.png" alt="Wind-icon" class="wind-icon">
+                    <div class="text">
+                        <span id="wind-speed">12 km/h</span>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="https://kit.fontawesome.com/79e4045b9c.js" crossorigin="anonymous"></script>
+</body>
+</html>

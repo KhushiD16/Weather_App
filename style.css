@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+    font-family: Arial, sans-serif;
+}
+body{
+    background: linear-gradient(135deg, #63b5ec, #f1e4d6);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 400px;
+    height: min-content;
+}
+.search-box{
+    width: 100%;
+    height: min-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.search-box input{
+    width: 80%;
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px 0 0 8px;
+    border: 1px solid #ccc;
+    background-color: #e2f2f8;
+    font-size: 20px;
+    text-transform: capitalize;
+}
+.search-box input::placeholder{
+    color: #727171;
+}
+.search-box button{
+    width: 46px;
+    height: 46px;
+    border-radius: 0 8px 8px 0;
+    background-color: #78c3f5;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+.search-box button:hover{
+    background-color: #4a9edc;
+}
+.weather-body{
+    margin-block: 20px;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.weather-body img{
+    width: 60%;
+}
+.weather-box{
+    margin-block: 20px;
+    text-align: center;
+}
+.weather-box .temperature{
+    font-size: 40px;
+    color: #333;
+    position: relative;
+}
+.weather-box .temperature sup{
+    font-size: 20px;
+    position: absolute;
+    font-weight: bold;
+}
+.weather-box .description{
+    font-size: 20px;
+    font-weight: 500;
+    color: #3d3939;
+    text-transform: capitalize;
+}
+.weather-details{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.weather-details .humidity, .weather-details .wind{
+    display: flex;
+    img{
+        width: 30px;
+    }
+    justify-content: center;
+    font-size: 15px;
+    color: #444242;
+    text-transform: capitalize;
+    font-weight: 500;
+    flex: 1;
+}
+.weather-details .humidity{
+    border-right: 1px solid #ccc;
+}
+.weather-details .wind{
+    padding-left: 10px;
+}
+.weather-details .text{
+    margin-left: 10px;
+    font-size: 13px;
+}
+.weather-details .text span{
+    font-size: 17px;
+    font-weight: 510;
+}
+.location-not-found{
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.location-not-found h1{
+    color: #333;
+    margin-bottom: 20px;
+}
+.location-not-found img{
+    width: 60%;
+    margin-bottom: 20px;
+}
