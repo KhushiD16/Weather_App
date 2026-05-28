@@ -8,7 +8,7 @@ const windSpeed = document.getElementById("wind-speed");
 const locationNotFound = document.querySelector(".location-not-found");
 const weatherBody = document.querySelector(".weather-body");
 async function checkWeather(location) {
-    const apiKey = "419f7eb10d04824d2ac361c57281b1f0";
+    const apiKey = "b1532125945c710a18e2dc963342fccf";
     const url =`https://api.openweathermap.org/data/2.5/weather?q=${location}&appid=${apiKey}&units=metric`;
     const response = await fetch(url);
     const weatherData = await response.json();
